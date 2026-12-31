@@ -1,0 +1,6 @@
+/target
+/engine
+/dist
+/screenshots
+/engine-host/publish
+*.log
